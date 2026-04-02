@@ -1361,7 +1361,6 @@
         "framework": ".NETCoreApp,Version=v10.0",
         "dependencies": {
           "AttendenceManagementDomain": "1.0.0",
-          "AutoMapper.Extensions.Microsoft.DependencyInjection": "12.0.1",
           "Microsoft.EntityFrameworkCore": "10.0.5",
           "Microsoft.EntityFrameworkCore.SqlServer": "10.0.5",
           "Microsoft.Extensions.Logging.Log4Net.AspNetCore": "8.0.0",
@@ -3940,23 +3939,23 @@
     ]
   },
   "packageFolders": {
-    "C:\\Users\\akils\\.nuget\\packages\\": {},
+    "C:\\Users\\EDISON\\.nuget\\packages\\": {},
     "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "D:\\AttendenceManagement\\AttendenceManagementApplication\\AttendenceManagementApplication.csproj",
+      "projectUniqueName": "C:\\Users\\EDISON\\OneDrive\\Pictures\\AttendenceManagement (2) (1)\\AttendenceManagement\\AttendenceManagementApplication\\AttendenceManagementApplication.csproj",
       "projectName": "AttendenceManagementApplication",
-      "projectPath": "D:\\AttendenceManagement\\AttendenceManagementApplication\\AttendenceManagementApplication.csproj",
-      "packagesPath": "C:\\Users\\akils\\.nuget\\packages\\",
-      "outputPath": "D:\\AttendenceManagement\\AttendenceManagementApplication\\obj\\",
+      "projectPath": "C:\\Users\\EDISON\\OneDrive\\Pictures\\AttendenceManagement (2) (1)\\AttendenceManagement\\AttendenceManagementApplication\\AttendenceManagementApplication.csproj",
+      "packagesPath": "C:\\Users\\EDISON\\.nuget\\packages\\",
+      "outputPath": "C:\\Users\\EDISON\\OneDrive\\Pictures\\AttendenceManagement (2) (1)\\AttendenceManagement\\AttendenceManagementApplication\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
       ],
       "configFilePaths": [
-        "C:\\Users\\akils\\AppData\\Roaming\\NuGet\\NuGet.Config",
+        "C:\\Users\\EDISON\\AppData\\Roaming\\NuGet\\NuGet.Config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
       ],
@@ -3965,22 +3964,26 @@
       ],
       "sources": {
         "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+        "C:\\Program Files\\dotnet\\library-packs": {},
         "https://api.nuget.org/v3/index.json": {}
       },
       "frameworks": {
         "net10.0": {
           "targetAlias": "net10.0",
           "projectReferences": {
-            "D:\\AttendenceManagement\\AttendanceManagementInfrastructure\\AttendanceManagementInfrastructure.csproj": {
-              "projectPath": "D:\\AttendenceManagement\\AttendanceManagementInfrastructure\\AttendanceManagementInfrastructure.csproj"
+            "C:\\Users\\EDISON\\OneDrive\\Pictures\\AttendenceManagement (2) (1)\\AttendenceManagement\\AttendanceManagementInfrastructure\\AttendanceManagementInfrastructure.csproj": {
+              "projectPath": "C:\\Users\\EDISON\\OneDrive\\Pictures\\AttendenceManagement (2) (1)\\AttendenceManagement\\AttendanceManagementInfrastructure\\AttendanceManagementInfrastructure.csproj"
             },
-            "D:\\AttendenceManagement\\AttendenceManagementDomain\\AttendenceManagementDomain.csproj": {
-              "projectPath": "D:\\AttendenceManagement\\AttendenceManagementDomain\\AttendenceManagementDomain.csproj"
+            "C:\\Users\\EDISON\\OneDrive\\Pictures\\AttendenceManagement (2) (1)\\AttendenceManagement\\AttendenceManagementDomain\\AttendenceManagementDomain.csproj": {
+              "projectPath": "C:\\Users\\EDISON\\OneDrive\\Pictures\\AttendenceManagement (2) (1)\\AttendenceManagement\\AttendenceManagementDomain\\AttendenceManagementDomain.csproj"
             }
           }
         }
       },
       "warningProperties": {
+        "noWarn": [
+          "NU1903"
+        ],
         "warnAsError": [
           "NU1605"
         ]
@@ -3990,7 +3993,7 @@
         "auditLevel": "low",
         "auditMode": "all"
       },
-      "SdkAnalysisLevel": "10.0.200"
+      "SdkAnalysisLevel": "10.0.100"
     },
     "frameworks": {
       "net10.0": {
@@ -4035,7 +4038,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.200/PortableRuntimeIdentifierGraph.json",
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.102/PortableRuntimeIdentifierGraph.json",
         "packagesToPrune": {
           "Microsoft.CSharp": "(,4.7.32767]",
           "Microsoft.VisualBasic": "(,10.4.32767]",
@@ -4312,17 +4315,5 @@
         }
       }
     }
-  },
-  "logs": [
-    {
-      "code": "NU1903",
-      "level": "Warning",
-      "warningLevel": 1,
-      "message": "Package 'AutoMapper' 12.0.1 has a known high severity vulnerability, https://github.com/advisories/GHSA-rvv3-g6hj-g44x",
-      "libraryId": "AutoMapper",
-      "targetGraphs": [
-        "net10.0"
-      ]
-    }
-  ]
+  }
 }
